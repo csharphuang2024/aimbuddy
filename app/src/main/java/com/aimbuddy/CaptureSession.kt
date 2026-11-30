@@ -150,7 +150,7 @@ class CaptureSession(
 
         // The detector looks at a region of at most 448 px, so a wider capture only costs the
         // phone GPU time without helping detection.
-        const val MAX_LONG_EDGE = 1600
+        const val MAX_LONG_EDGE = 1280   // fork: 1600 -> 1280, less compositing/copy work per frame
 
         // Two images are enough: each one is copied and closed inside the callback.
         const val MAX_IMAGES = 2

@@ -77,11 +77,11 @@ struct TrackerConfig {
     float highScore = 0.40f;          ///< Detections at or above this are matched to existing targets first.
     float lowScore = 0.12f;           ///< Detections between lowScore and highScore only keep tracked targets alive.
     float birthScore = 0.50f;         ///< A new target needs a detection at least this confident.
-    int confirmHits = 3;              ///< Matches needed before a new target counts as real.
+    int confirmHits = 2;              ///< Matches needed before a new target counts as real.
     int tentativeMisses = 1;          ///< Frames in a row a target not yet confirmed may be missed in and still be kept. With
                                       ///< none, a detector that misses one frame in three rarely confirms a running player
                                       ///< before it is out of reach; a false alarm seen once is still gone a frame later.
-    float showTentativeScore = 0.90f; ///< A tentative target this confident is drawn right away.
+    float showTentativeScore = 0.70f; ///< A tentative target this confident is drawn right away.
     float minIou = 0.05f;             ///< Boxes overlapping less than this are matched by distance instead.
     float gateSigmas = 4.0f;          ///< Non-overlapping boxes match only within this many standard deviations
                                       ///< of where the target is expected, so a neighbour is never mistaken for it.

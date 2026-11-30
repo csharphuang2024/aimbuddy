@@ -14,8 +14,8 @@ internal fun detectionLimitFor(thermalStatus: Int): Float = when {
     else -> 0f
 }
 
-private const val MODERATE_LIMIT_PER_SECOND = 30f
-private const val SEVERE_LIMIT_PER_SECOND = 15f
+private const val MODERATE_LIMIT_PER_SECOND = 60f   // fork: 30 -> 60, latency first
+private const val SEVERE_LIMIT_PER_SECOND = 30f     // fork: 15 -> 30
 private const val TAG = "ThermalGovernor"
 
 /**

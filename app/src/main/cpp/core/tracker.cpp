@@ -91,7 +91,7 @@ TrackerConfig TrackerConfig::forConfidence(float confidence) {
     config.birthScore = birth;
     config.highScore = std::max(0.20f, birth - 0.10f);
     config.lowScore = std::max(0.10f, std::min(birth * 0.30f, 0.20f));
-    config.showTentativeScore = std::min(0.97f, birth + 0.40f);
+    config.showTentativeScore = std::min(0.97f, birth + 0.20f);  // fork: draw new boxes one frame sooner
     return config;
 }
 
